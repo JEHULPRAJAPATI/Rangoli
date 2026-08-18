@@ -273,25 +273,25 @@ export default function App() {
   const testimonials = [
     {
       id: 1,
-      name: 'Pooja & Rohan Sharma',
-      role: 'Wedding Clients',
-      text: 'Rangoli Photo Studio captured our wedding beautifully. Every photograph feels natural and emotional. The colors, lighting, and cinematic feel are exactly what we dreamed of. Highly recommended!',
+      name: 'Megha & Rohan',
+      role: 'Wedding',
+      text: 'Rangoli Photo Studio captured our wedding beautifully. Every photograph feels natural and emotional. Highly recommended!',
       rating: 5,
       avatar: 'https://images.unsplash.com/photo-1594744803329-e58b31de215f?q=80&w=120&auto=format&fit=crop'
     },
     {
       id: 2,
-      name: 'Aditya Sen',
-      role: 'Corporate Headshots',
-      text: 'Extremely professional team, high-grade equipment, and amazing lighting setup. The corporate portraits completely exceeded my expectations. Prompt delivery too!',
+      name: 'Anjali & Karan',
+      role: 'Pre Wedding',
+      text: 'The team is very professional and friendly. Our pre-wedding shoot was an amazing experience. Thank you so much!',
       rating: 5,
       avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=120&auto=format&fit=crop'
     },
     {
       id: 3,
-      name: 'Neha & Vicky K.',
-      role: 'Pre-Wedding Shoot',
-      text: 'The pre-wedding shoot was incredibly fun! The photographers made us feel so comfortable, and the final cinematic teaser video is stunning. All our friends and family are in love with it.',
+      name: 'Priya Sharma',
+      role: 'Baby Shoot',
+      text: 'The baby photoshoot was wonderful! They are so patient and creative. We loved the final pictures.',
       rating: 5,
       avatar: 'https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?q=80&w=120&auto=format&fit=crop'
     }
@@ -953,7 +953,7 @@ export default function App() {
                     <div className="info-icon"><Phone size={20} /></div>
                     <div>
                       <h4>Call / WhatsApp</h4>
-                      <p>+91 99999 88888</p>
+                      <p>+91 98265 63210</p>
                     </div>
                   </div>
                   <div className="contact-info-item">
@@ -967,7 +967,7 @@ export default function App() {
                     <div className="info-icon"><MapPin size={20} /></div>
                     <div>
                       <h4>Studio Address</h4>
-                      <p>Shop 104, Royal Crest Complex, CG Road, Ahmedabad, India</p>
+                      <p>123, Sunshine Street, Surat, Gujarat - 395001</p>
                     </div>
                   </div>
                   <div className="contact-info-item">
@@ -1190,9 +1190,10 @@ export default function App() {
           <div>
             <h4>Contact Info</h4>
             <ul className="footer-contact-info">
-              <li><Phone size={16} /> +91 99999 88888</li>
+              <li><Phone size={16} /> +91 98265 63210</li>
+              <li><Phone size={16} /> +91 98265 63210</li>
               <li><Mail size={16} /> info@rangoliphotostudio.com</li>
-              <li><MapPin size={16} /> Shop 104, Royal Crest Complex, CG Road, Ahmedabad, India</li>
+              <li><MapPin size={16} /> 123, Sunshine Street, Surat, Gujarat - 395001</li>
             </ul>
           </div>
         </div>
